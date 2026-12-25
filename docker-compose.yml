@@ -1,0 +1,17 @@
+services:
+  jbox:
+    image: ghcr.io/jerryfang527/j-box:latest
+    container_name: jbox
+    restart: unless-stopped
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    environment:
+      - TZ=Asia/Shanghai
+      - PORT=7777
+    volumes:
+      - ./data:/opt/jbox/data
+      - ./etc:/opt/jbox/etc
