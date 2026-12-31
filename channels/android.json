@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "platform": "android",
+  "updatedAt": "2026-12-31T06:57:17Z",
+  "latest": {
+    "version": "0.3.5",
+    "tag": "android-v0.3.5",
+    "publishedAt": "2026-12-31T06:57:16Z",
+    "notes": "### J-Box Android v0.3.5\n- 修复手机外网无代理检查更新失败（迁移至 `j-box-releases` 并接入独立通道 `channels/android.json`）\n- 补齐无代理检查更新与 APK 下载多镜像自动回退（支持 CDN 与 gh-proxy 镜像）\n- 校验拒绝伪 200 HTML 报错页与 ZIP/APK 文件头，提升下载可靠性",
+    "releaseUrl": "https://github.com/jerryfang527/j-box-releases/releases/tag/android-v0.3.5",
+    "downloadUrl": "https://github.com/jerryfang527/j-box-releases/releases/download/android-v0.3.5/jbox-android-android-v0.3.5-arm64.apk",
+    "sha256Url": "https://github.com/jerryfang527/j-box-releases/releases/download/android-v0.3.5/jbox-android-android-v0.3.5-arm64.apk.sha256",
+    "assetName": "jbox-android-android-v0.3.5-arm64.apk",
+    "assetSize": 48994044,
+    "prerelease": true
+  },
+  "releases": [
+    {
+      "version": "0.3.5",
+      "tag": "android-v0.3.5",
+      "publishedAt": "2026-12-31T06:57:16Z",
+      "notes": "### J-Box Android v0.3.5\n- 修复手机外网无代理检查更新失败（迁移至 `j-box-releases` 并接入独立通道 `channels/android.json`）\n- 补齐无代理检查更新与 APK 下载多镜像自动回退（支持 CDN 与 gh-proxy 镜像）\n- 校验拒绝伪 200 HTML 报错页与 ZIP/APK 文件头，提升下载可靠性",
+      "releaseUrl": "https://github.com/jerryfang527/j-box-releases/releases/tag/android-v0.3.5",
+      "downloadUrl": "https://github.com/jerryfang527/j-box-releases/releases/download/android-v0.3.5/jbox-android-android-v0.3.5-arm64.apk",
+      "sha256Url": "https://github.com/jerryfang527/j-box-releases/releases/download/android-v0.3.5/jbox-android-android-v0.3.5-arm64.apk.sha256",
+      "assetName": "jbox-android-android-v0.3.5-arm64.apk",
+      "assetSize": 48994044,
+      "prerelease": true
+    }
+  ]
+}
